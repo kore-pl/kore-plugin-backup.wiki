@@ -20,3 +20,8 @@ A：`backup.schedule.set` 只返回任务描述（`created=false`、`task_id=""`
 
 **Q：有没有伪进度？**
 A：没有。`entries`/`bytes` 是真实计数，`stages[]` 是真实阶段 `db_dump`/`pack` 的实测耗时。
+
+## 相关页面
+
+[首页](Home) · [安装](Installation) · [配置](Configuration) · [使用](Usage) · [常见问题](FAQ) · [变更记录](Changelog)
+

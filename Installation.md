@@ -23,3 +23,8 @@
 | `db_dump_bin` | `mysqldump` | mysqldump 可执行文件路径或命令名 |
 
 环境变量兼容：`KORE_BACKUP_DIR`、`KORE_BACKUP_ALLOW_ROOTS`、`KORE_BACKUP_DB_HOST`、`KORE_BACKUP_DB_PORT`、`KORE_BACKUP_DB_USER`、`KORE_BACKUP_DB_PASSWORD`。
+
+## 相关页面
+
+[首页](Home) · [安装](Installation) · [配置](Configuration) · [使用](Usage) · [常见问题](FAQ) · [变更记录](Changelog)
+

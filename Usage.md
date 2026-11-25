@@ -31,3 +31,8 @@
 ## restore
 
 先解到目标同文件系统临时目录，全部条目成功才 rename 到 `target_dir`；目标已存在必须为空目录。拒绝路径穿越、设备/FIFO/硬链接与单条目 >2 GiB。
+
+## 相关页面
+
+[首页](Home) · [安装](Installation) · [配置](Configuration) · [使用](Usage) · [常见问题](FAQ) · [变更记录](Changelog)
+

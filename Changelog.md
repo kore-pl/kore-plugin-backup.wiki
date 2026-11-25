@@ -13,3 +13,8 @@
 - 生产级备份、恢复与完整性校验：全部使用标准库 `archive/tar` + `compress/gzip`，不依赖外部 `tar` / `gzip` 命令或第三方 Go 库。
 - `site` / `db` 备份维度、作业进度（`backup.jobs`）、下载分块（`backup.download`）、保留与统计（`backup.retention` / `backup.stats` / `backup.verify`）。
 - 定时备份交给内核 scheduler，插件内零 ticker / 零定时 goroutine（G-19）。
+
+## 相关页面
+
+[首页](Home) · [安装](Installation) · [配置](Configuration) · [使用](Usage) · [常见问题](FAQ) · [变更记录](Changelog)
+
